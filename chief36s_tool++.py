@@ -3887,7 +3887,7 @@ def main_ui():
                            "Esc clear search",
              bg=SIDEBAR, fg=MUTED, font=(FONT, 9), justify="left").pack(
                  side="bottom", anchor="w", padx=20, pady=(0, 4))
-    tk.Label(sidebar, text=f"Made by Chief added ++ BY 1_4H · v{VERSION}", bg=SIDEBAR,
+    tk.Label(sidebar, text=f"Made by Chief added ++ BY H114 · v{VERSION}", bg=SIDEBAR,
              fg=MUTED, font=(FONT, 10)).pack(side="bottom", anchor="w",
                                               padx=20, pady=(0, 18))
 
