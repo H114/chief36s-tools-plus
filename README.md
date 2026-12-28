@@ -10,6 +10,7 @@ card: parallel box art & game metadata without ScreenScraper, cross-folder
 deduplication, 1G1R USA-first region filtering, corrupt ROM quarantine,
 port cover auto-detection, SD filesystem repair, safe eject, backups,
 reports, and ADB tools over a USB cable.
+![Chief36S Tools++](docs/screenshot.png)
 
 > **Credits:** Originally created by **ChiefByAD** ([Chief36S Tools v1.3.1](https://github.com)).
 > Extended Edition (**Chief36S Tools++ v2.0.0**) modified and expanded by **H114**.
