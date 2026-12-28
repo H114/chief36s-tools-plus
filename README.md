@@ -10,6 +10,7 @@ card: parallel box art & game metadata without ScreenScraper, cross-folder
 deduplication, 1G1R USA-first region filtering, corrupt ROM quarantine,
 port cover auto-detection, SD filesystem repair, safe eject, backups,
 reports, and ADB tools over a USB cable.
+
 <img width="1024" height="914" alt="Screenshot" src="https://github.com/user-attachments/assets/c07cae1b-1ceb-4b51-a802-d3552315fca8" />
 
 
