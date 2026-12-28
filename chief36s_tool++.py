@@ -3660,10 +3660,6 @@ def main_ui():
              font=(FONT, 15, "bold")).pack(anchor="w", pady=(8, 0))
     tk.Label(brand, text="Everything for your R36S", bg=SIDEBAR, fg=MUTED,
              font=(FONT, 10)).pack(anchor="w", pady=(0, 14))
-    tk.Label(brand, text="Chief36S Tools++", bg=SIDEBAR, fg=TEXT,
-             font=(FONT, 15, "bold")).pack(anchor="w", pady=(8, 0))
-    tk.Label(brand, text="Everything for your R36S", bg=SIDEBAR, fg=MUTED,
-             font=(FONT, 10)).pack(anchor="w", pady=(0, 14))
 
     tk.Label(sidebar, text="LIBRARY", bg=SIDEBAR, fg=MUTED,
              font=(FONT, 9, "bold")).pack(anchor="w", padx=20, pady=(6, 6))
@@ -3885,11 +3881,11 @@ def main_ui():
     tk.Label(sidebar, text="Ctrl+K command palette · Ctrl+F search\n"
                            "Ctrl+L clear log · Ctrl+1-9 groups\n"
                            "Esc clear search",
-             bg=SIDEBAR, fg=MUTED, font=(FONT, 9), justify="left").pack(
-                 side="bottom", anchor="w", padx=20, pady=(0, 4))
-    tk.Label(sidebar, text=f"Made by Chief added ++ BY H114 · v{VERSION}", bg=SIDEBAR,
-             fg=MUTED, font=(FONT, 10)).pack(side="bottom", anchor="w",
-                                              padx=20, pady=(0, 18))
+             bg=SIDEBAR, fg=MUTED, font=(FONT, 9), justify="left",
+             wraplength=175).pack(side="bottom", anchor="w", padx=20, pady=(0, 4))
+    tk.Label(sidebar, text=f"ChiefByAD · Extended by H114 · v{VERSION}", bg=SIDEBAR,
+             fg=MUTED, font=(FONT, 9), wraplength=175, justify="left").pack(
+                 side="bottom", anchor="w", padx=20, pady=(0, 18))
 
     # ---------- main header ----------
     header = tk.Frame(main, bg=BG)
